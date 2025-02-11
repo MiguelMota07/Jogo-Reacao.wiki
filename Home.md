@@ -1,6 +1,6 @@
 Needed to run the package:
 
-py --version < 3.13
+py --version == 3.12.4
 
 py -m pip install pygame
 
