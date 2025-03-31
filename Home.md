@@ -9,3 +9,5 @@ py -m pip install opencv-python
 py -m pip install mediapipe
 
 py -m pip install mysql.connector
+
+py -m pip install psutil
